@@ -3855,7 +3855,7 @@ const produtos = [
       prontaEntrega: {
         P: 0,
         M: 0,
-        G: 0,
+        G:  1,
         GG: 0,
 "2GG": 0,
 "3GG": 0,
