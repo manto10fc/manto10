@@ -3872,10 +3872,10 @@ const produtos = [
     personalizacao: true,
     valorPersonalizacao: 20,
 
-    imagem: "img/produtos/internacionais/real-26-27-ii/real-26-27-ii-frente.png",
+    imagem: "img/produtos/internacionais/real-26-27-ii/real-26-27-ii-frente.webp",
     imagens: [
-      "img/produtos/internacionais/real-26-27-ii/real-26-27-ii-frente.png",
-      "img/produtos/internacionais/real-26-27-ii/real-26-27-ii-costas.png"
+      "img/produtos/internacionais/real-26-27-ii/real-26-27-ii-frente.webp",
+      "img/produtos/internacionais/real-26-27-ii/real-26-27-ii-costas.webp"
     ],
 
     destaque: true
