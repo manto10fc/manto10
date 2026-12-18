@@ -4032,10 +4032,10 @@ const produtos = [
     personalizacao: true,
     valorPersonalizacao: 20,
 
-    imagem: "img/produtos/selecoes/paraguai-26-27-i/paraguai-26-27-i-frente.png",
+    imagem: "img/produtos/selecoes/paraguai-26-27-i/paraguai-26-27-i-frente.webp",
     imagens: [
-      "img/produtos/selecoes/paraguai-26-27-i/paraguai-26-27-i-frente.png",
-      "img/produtos/selecoes/paraguai-26-27-i/paraguai-26-27-i-costas.png"
+      "img/produtos/selecoes/paraguai-26-27-i/paraguai-26-27-i-frente.webp",
+      "img/produtos/selecoes/paraguai-26-27-i/paraguai-26-27-i-costas.webp"
     ],
 
     destaque: true
