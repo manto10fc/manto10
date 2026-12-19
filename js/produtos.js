@@ -4364,7 +4364,7 @@ const produtos = [
   {
     id: 110,
     codigo: "00110",
-    nome: "Camisa México II 26/27",
+    nome: "Camisa México III 26/27",
     categoria: "Seleções",
     tipo: "normal",
     marca: "Adidas",
@@ -4392,10 +4392,10 @@ const produtos = [
     personalizacao: true,
     valorPersonalizacao: 20,
 
-    imagem: "img/produtos/selecoes/mexico-26-27-ii/mexico-26-27-ii-frente.webp",
+    imagem: "img/produtos/selecoes/mexico-26-27-iii/mexico-26-27-iii-frente.webp",
     imagens: [
-      "img/produtos/selecoes/mexico-26-27-ii/mexico-26-27-ii-frente.webp",
-      "img/produtos/selecoes/mexico-26-27-ii/mexico-26-27-ii-costas.webp"
+      "img/produtos/selecoes/mexico-26-27-iii/mexico-26-27-iii-frente.webp",
+      "img/produtos/selecoes/mexico-26-27-iii/mexico-26-27-iii-costas.webp"
     ],
 
     destaque: true
@@ -7923,10 +7923,10 @@ const produtos = [
   {
     id: 199,
     codigo: "00199",
-    nome: "Camisa Inglaterra II 26/27",
+    nome: "Camisa Máxico II 26/27",
     categoria: "Seleções",
     tipo: "normal",
-    marca: "Nike",
+    marca: "Adidas",
     temporada: "2026/2027",
     versao: "Torcedor",
 
@@ -7951,10 +7951,10 @@ const produtos = [
     personalizacao: true,
     valorPersonalizacao: 20,
 
-    imagem: "img/produtos/selecoes/inglaterra-26-ii/inglaterra-26-ii-frente.webp",
+    imagem: "img/produtos/selecoes/mexico-26-27-ii/mexico-26-27-ii-frente.webp",
     imagens: [
-      "img/produtos/selecoes/inglaterra-26-ii/inglaterra-26-ii-frente.webp",
-      "img/produtos/selecoes/inglaterra-26-ii/inglaterra-26-ii-costas.webp"
+      "img/produtos/selecoes/mexico-26-27-ii/mexico-26-27-ii-frente.webp",
+      "img/produtos/selecoes/mexico-26-27-ii/mexico-26-27-ii-costas.webp"
     ],
 
     destaque: true
